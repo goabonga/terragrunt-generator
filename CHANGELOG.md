@@ -6,6 +6,12 @@ adheres to [Semantic Versioning](https://semver.org/). New entries are
 generated from [Conventional Commits](https://www.conventionalcommits.org/)
 by [multicz](https://github.com/goabonga/multicz).
 
+## [1.3.2] - 2026-12-21
+
+### Fixed
+
+- **deps**: bump python-hcl2 from 8.2.0 to 8.3.0 (`aafe2ad`)
+
 ## [1.3.1] - 2026-11-16
 
 ### Fixed
