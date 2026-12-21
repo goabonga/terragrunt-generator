@@ -791,15 +791,15 @@ wheels = [
 
 [[package]]
 name = "python-hcl2"
-version = "8.2.0"
+version = "8.3.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "lark" },
     { name = "regex" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/b0/c1/f1da88976116f93865429c07758febb8a0e9c66830c3107f5ba6f029253d/python_hcl2-8.2.0.tar.gz", hash = "sha256:88b615c2cea920090e4a8d869d8aa7ccb3658a9bd48e75a4b76fa6685e2ce657", size = 120530, upload-time = "2026-11-09T14:51:21.463Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/07/99/f9d1504e763e90af3b1e9dc88e80de2163d018b943b57097508388a8090e/python_hcl2-8.3.0.tar.gz", hash = "sha256:486447baa7ac0a4c81b12f101e6770051fe787d06e139b54f0687de3d7fb422b", size = 128532, upload-time = "2026-12-16T15:48:00.423Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/a3/65/bf71aaef9b8fe677e8a9d8f96f67b4f6989fe59eeeef177288de70513f8a/python_hcl2-8.2.0-py3-none-any.whl", hash = "sha256:00a213df1b33e4d69b607b2f0a6a0a21f2c0df2d69ad6a2cb3d5af468f17a087", size = 102916, upload-time = "2026-11-09T14:51:20.377Z" },
+    { url = "https://files.pythonhosted.org/packages/23/e5/74e6bdfcb5d924d11cff6a6e946cf0ee8ca917594768b47dad77bd392767/python_hcl2-8.3.0-py3-none-any.whl", hash = "sha256:082324756bd758880d95fc57ffd53e1d03b68668301d4ed069e05cafc1097392", size = 106977, upload-time = "2026-12-16T15:47:59.397Z" },
 ]
 
 [[package]]
@@ -973,7 +973,7 @@ favicon = [
 [package.metadata]
 requires-dist = [
     { name = "gitpython", specifier = "==3.2.1" },
-    { name = "python-hcl2", specifier = "==8.2.0" },
+    { name = "python-hcl2", specifier = "==8.3.0" },
 ]
 
 [package.metadata.requires-dev]
